@@ -1,0 +1,32 @@
+We asked Chatgpt: How do we fix the error in my NLPRunner.java, so I showed the code to see what the problem was.
+It responded: We called the prompt method twice so instead it helped us write a new one so that it only prints the promt once.
+1. public class NLPRunner {
+  public static void main(String[] args) {
+
+    MyNLP nlp = new MyNLP();
+
+    nlp.prompt(); // this already prints everything
+
+  }
+}
+
+We asked Mr.Aiello: How do we start this project so that we could get the right natural language proccessing technique we wanted.
+He responded: I can help you by getting some starter code that could give you a boost which was:
+1.  public ArrayList<String> createUniqueWordList(ArrayList<String> allWords) {
+
+    return null;
+  }
+
+  public ArrayList<Integer> createUniqueWordCounts(ArrayList<String> allWords) {
+
+    return null;
+  }
+
+2.  public void printSummary() {
+    System.out.println("\nHere are the words from your sentence and how many times they appeared...");
+for (int i = 0; i < uniqueWords.size(); i++) {
+    System.out.println(uniqueWords.get(i) + ": " + uniqueWordCounts.get(i));
+
+3. // TODO: Create 1-2 meaningful ArrayList 
+  private ArrayList<String> uniqueWords;
+  private ArrayList<Integer> uniqueWordCounts;
